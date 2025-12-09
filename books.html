@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Мій улюблений спорт — Футбол</title>
+  <style>
+    :root{
+      --bg:#f7fafc; --card:#ffffff; --accent:#0b6bd6; --muted:#6b7280;
+      --radius:12px; --pad:18px;
+    }
+    body{
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: linear-gradient(180deg,var(--bg),#eef4ff);
+      color:#0f1724; margin:0; padding:24px;
+    }
+    .wrap{max-width:980px;margin:0 auto;}
+    header{display:flex;gap:14px;align-items:center;margin-bottom:18px;}
+    .logo{width:74px;height:74px;border-radius:12px;
+      background:linear-gradient(135deg,#0b6bd6,#6fa8ff);
+      color:white; display:flex;align-items:center;justify-content:center;font-weight:700;box-shadow:0 8px 22px rgba(11,107,214,0.12);}
+    h1{margin:0;font-size:26px;}
+    .lead{color:var(--muted);margin-top:6px;}
+    main{display:grid;grid-template-columns:2fr 1fr;gap:18px;}
+    .card{background:var(--card);padding:var(--pad);border-radius:var(--radius);box-shadow:0 8px 18px rgba(15,23,42,0.06);}
+    h2{margin-top:0;}
+    img{max-width:100%;border-radius:8px;display:block;}
+    figure{margin:0 0 12px 0;}
+    figcaption{font-size:13px;color:var(--muted);margin-top:6px;}
+    table{width:100%;border-collapse:collapse;margin-top:8px;}
+    th,td{padding:8px 10px;border:1px solid #e6eefc;text-align:left;font-size:14px;}
+    th{background:#f1f7ff;color:#084a9a;}
+    ol,ul{margin:8px 0 12px 20px;}
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px;}
+    @media(max-width:820px){main{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo" aria-hidden="true">СП</div>
+      <div>
+        <h1>Мій улюблений спорт — Футбол</h1>
+        <div class="lead">Короткий опис, улюблені команди, причини та розклад матчів</div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Ліва колонка: опис, списки, галерея, таблиця -->
+      <section class="card" aria-labelledby="about">
+        <h2 id="about">Короткий опис</h2>
+        <p>
+          Футбол — це найпопулярніша командна гра у світі. Він поєднує швидкість, техніку,
+          тактику та емоційну віддачу гравців і вболівальників. Кожен матч — це історія,
+          де команда та гравці борються за перемогу протягом 90 хвилин.
+        </p>
+
+        <h3>Улюблені команди та спортсмени (впорядкований список)</h3>
+        <ol>
+          <li>Manchester City — командний стиль і тактика</li>
+          <li>FC Barcelona — красива комбінаційна гра</li>
+          <li>Lionel Messi — творчість і майстерність</li>
+          <li>Cristiano Ronaldo — сила та професіоналізм</li>
+        </ol>
+
+        <h3>Чому мені подобається футбол (невпорядкований список)</h3>
+        <ul>
+          <li>Неймовірні швидкі контратаки</li>
+          <li>Командна гра та взаєморозуміння</li>
+          <li>Класні індивідуальні вміння</li>
+          <li>Сильні емоції під час матчів</li>
+        </ul>
+
+        <h3>Галерея</h3>
+        <figure>
+          <img src="https://via.placeholder.com/900x420?text=Football+Stadium" alt="Стадіон під час матчу" />
+          <figcaption>Атмосфера на стадіоні — підтримка фанатів</figcaption>
+        </figure>
+
+        <figure>
+          <img src="https://via.placeholder.com/900x420?text=Player+Scoring" alt="Гравець забиває гол" />
+          <figcaption>Ключовий момент — забитий гол</figcaption>
+        </figure>
+
+        <h3>Розклад домашніх матчів (приклад)</h3>
+        <table aria-describedby="schedule-desc">
+          <caption id="schedule-desc" style="caption-side:top;text-align:left;font-weight:600;padding-bottom:6px;">
+            Розклад на початок сезону (приклад)
+          </caption>
+          <thead>
+            <tr><th>Дата</th><th>Час</th><th>Суперник</th><th>Стадіон</th><th>Примітка</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>2025-08-21</td><td>19:45</td><td>Rivals FC</td><td>City Arena</td><td>Перший домашній матч</td></tr>
+            <tr><td>2025-09-05</td><td>17:00</td><td>United Stars</td><td>City Arena</td><td>Очікується аншлаг</td></tr>
+            <tr><td>2025-10-12</td><td>20:00</td><td>Champion Club</td><td>City Arena</td><td>Пряма трансляція</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Права колонка: короткі факти, статистика, поради -->
+      <aside class="card" aria-labelledby="facts">
+        <h2 id="facts">Швидкі факти</h2>
+        <p style="color:var(--muted);margin-top:6px;">Коротка інформація про команду та поради для вболівальників.</p>
+
+        <h4>Базова статистика</h4>
+        <ul>
+          <li>Рік заснування: 1880 (приклад)</li>
+          <li>Стадіон: City Arena (55 000 глядачів)</li>
+          <li>Трофеї: 6 чемпіонських титулів</li>
+        </ul>
+
+        <h4>Ключові гравці</h4>
+        <ol>
+          <li>Номер 10 — плеймейкер</li>
+          <li>Капітан — центральний захисник</li>
+          <li>Воротар — лідер оборони</li>
+        </ol>
+
+        <h4>Поради для походу на матч</h4>
+        <ul>
+          <li>Приїжджай раніше, щоб знайти паркування</li>
+          <li>Візьми з собою шарф у клубних кольорах</li>
+          <li>Перевір квитки та правила стадіону заздалегідь</li>
+        </ul>
+      </aside>
+    </main>
+
+    <footer class="card" role="contentinfo">
+      <p style="margin:0;">Цей шаблон можна редагувати: замініть текст, списки, зображення та таблицю на свої реальні дані.</p>
+    </footer>
+  </div>
+</body>
+</html>
